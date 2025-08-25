@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    
+</head>
+<body>
+
+     <div class="import-export">
+     <button id="import">Import Data</button>
+     <button id="export"> Export In Excel</button>
+     </div>
+    <!--Record Entery Section-->
+   <div class="main-container">
+    <div class="form-section">
+        <form class="EmplyeeForm">
+        <label>Employee Name</label>
+        <input type="text" id="name"  placeholder="Enter Employee Name" required><br>
+
+        <label>Employee ID</label>
+        <input type="text" id="em_id"  placeholder="Enter Employee ID" required><br>
+
+        <label>Department</label><br>
+        <select name="department" id="depart" placeholder="Select Department">
+                
+                <option value="HR">HR Maneger</option>
+                <option value="java_developer">Java Developer</option>
+                <option value="python_developer">Python Developer</option>
+                <option value="mern_developer">Mern Developer</option>
+                <option value="Ai_ML">AI & ML Engineer</option>
+                <option value="Game_developer">Game Developer</option>
+                <option value="Marketing_manager">Marketing Maneger</option>
+                <option value="Iot">IOT Engineer</option>
+                <option value="Robotics">Robotics Engineer</option>
+                <option value="cyber_sequrity">Cyber Sequrity</option>
+                 <option value="Ba">Bussiness Anlytics</option>
+
+
+        </select><br>
+       
+         <label>Exprience</label>
+         <input  type="number" id="exper"  placeholder="Enter Exprience in years" required><br>
+    
+        <label>Email Address</label>
+         <input type="text" id="email"  placeholder="Enter Emai Address" required><br>
+
+        <label>Mobile Number</label> 
+        <input type="number" id="mob_num"  placeholder="Enter Mobile Number" required><br>
+        
+        <button type="submit" id="submit">Submit</button>
+        </form>
+    </div>
+    <!--Record Display Section-->
+    <div class="Records">
+      <table class="Record">
+        <thead>
+        <tr>
+            <th class="e-name"> Name</th>
+            <th class="e-id"> Employee ID</th>
+            <th class="t_head"> Department</th>
+            <th class="ex-year"> Exp. In Years</th>
+            <th class="t_head"> Email Address</th>
+            <th class="t_head"> Mobile Number</th>
+            <th class="rol"> Role</th>
+            <th class="delete"> <button id="delete" >Delete</button></th>
+        </tr>
+        </thead>
+         <tbody id="tbody">
+             <!--Insert Dynamically Records here in form of table data-->
+         </tbody>
+      </table>
+
+    </div>
+    
+    </div> 
+    <script src="manage.js"></script>
+</body>
+</html>
